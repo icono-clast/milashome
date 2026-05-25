@@ -6,15 +6,15 @@
 |---|---|
 | Site built (HTML/CSS/JS) | ✅ Done |
 | Git repo created | ✅ github.com/icono-clast/milashome |
-| Cloudflare Pages deployed | ✅ Live on `*.pages.dev` |
-| Git → Cloudflare auto-deploy | ⚠️ Needs GitHub reconnect in Pages settings |
-| Custom domain milashome.com | 🔄 In progress — nameservers already on Cloudflare |
-| Logo added | ❌ Needed — drop in `public/images/logo.png` |
-| Hero image | ❌ Needed — drop in `public/images/hero.jpg` |
-| About image | ❌ Needed — drop in `public/images/about.jpg` |
+| Cloudflare Pages deployed | ✅ Live |
+| Git → Cloudflare auto-deploy | ✅ Connected |
+| Custom domain milashome.com | ✅ Nameservers on Cloudflare |
+| Horizontal logo in nav/footer | ✅ Done |
+| Real photos (hero, about, strip) | ✅ Done |
+| Email forwarding (hello@milashome.com → Gmail) | ❌ To do — use Cloudflare Email Routing |
 | Contact form backend | ❌ Not yet — recommend Cloudflare Worker + Resend |
-| Google Search Console | ❌ After domain is live |
-| Google Business Profile | ❌ After domain is live |
+| Google Search Console | ❌ After email is confirmed working |
+| Google Business Profile | ❌ After email is confirmed working |
 
 ---
 
