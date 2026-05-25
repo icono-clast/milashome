@@ -1,5 +1,23 @@
 # Mila's Home — Site Setup & Iteration Guide
 
+## Current Status — 2026-05-25
+
+| Item | Status |
+|---|---|
+| Site built (HTML/CSS/JS) | ✅ Done |
+| Git repo created | ✅ github.com/icono-clast/milashome |
+| Cloudflare Pages deployed | ✅ Live on `*.pages.dev` |
+| Git → Cloudflare auto-deploy | ⚠️ Needs GitHub reconnect in Pages settings |
+| Custom domain milashome.com | 🔄 In progress — nameservers already on Cloudflare |
+| Logo added | ❌ Needed — drop in `public/images/logo.png` |
+| Hero image | ❌ Needed — drop in `public/images/hero.jpg` |
+| About image | ❌ Needed — drop in `public/images/about.jpg` |
+| Contact form backend | ❌ Not yet — recommend Cloudflare Worker + Resend |
+| Google Search Console | ❌ After domain is live |
+| Google Business Profile | ❌ After domain is live |
+
+---
+
 ## Project Overview
 
 | Field | Value |
@@ -7,7 +25,7 @@
 | Business | Mila's Home — Personal Organizing |
 | Domain | milashome.com |
 | Hosting | Cloudflare Pages |
-| DNS currently | WPEngine (redirect when ready) |
+| DNS | Nameservers already on Cloudflare ✅ |
 | Service area | Hudson Valley — Columbia, Greene, Dutchess counties; ~1 hr from Hudson, NY |
 | Primary goal | Lead generation (free consultation bookings) |
 | SEO strategy | Organic only (no paid search) |
