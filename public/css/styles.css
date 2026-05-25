@@ -143,8 +143,9 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 }
 
 .nav__logo-img {
-  height: 44px;
+  height: 48px;
   width: auto;
+  max-width: 220px;
 }
 
 .nav__links {
@@ -591,8 +592,9 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   text-align: center;
 }
 .footer__logo-img {
-  height: 40px;
+  height: 44px;
   width: auto;
+  max-width: 200px;
   opacity: .85;
   filter: brightness(0) invert(1);
 }
